@@ -1,0 +1,11 @@
+bin/
+obj/
+pack-arm/
+*.log
+*.appx
+*.appxbundle
+*.pfx
+*.cer
+*.user
+*.suo
+.vs/

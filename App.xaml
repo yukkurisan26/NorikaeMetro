@@ -1,0 +1,18 @@
+<Application
+    x:Class="NorikaeMetro.App"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    RequestedTheme="Dark">
+    <Application.Resources>
+        <SolidColorBrush x:Key="MetroBg" Color="#000000" />
+        <SolidColorBrush x:Key="MetroCard" Color="#1F1F1F" />
+        <SolidColorBrush x:Key="MetroAppBar" Color="#181818" />
+        <SolidColorBrush x:Key="MetroAccent" Color="#8CC63F" />
+        <SolidColorBrush x:Key="MetroCyan" Color="#0095D9" />
+        <SolidColorBrush x:Key="MetroMagenta" Color="#E6007E" />
+        <SolidColorBrush x:Key="MetroText" Color="#FFFFFF" />
+        <SolidColorBrush x:Key="MetroSubText" Color="#B0B0B0" />
+        <SolidColorBrush x:Key="MetroDimText" Color="#666666" />
+        <SolidColorBrush x:Key="MetroGold" Color="#FFD200" />
+    </Application.Resources>
+</Application>
