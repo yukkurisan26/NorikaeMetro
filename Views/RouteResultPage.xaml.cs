@@ -193,8 +193,8 @@ namespace NorikaeMetro.Views
 
         private void UpdateStarUI()
         {
-            StarIcon.Text = _starred ? "★" : "☆";
-            StarLabel.Text = _starred ? "登録済" : "登録";
+            StarBtn.Icon = new SymbolIcon(_starred ? Symbol.SolidStar : Symbol.OutlineStar);
+            StarBtn.Label = _starred ? "登録済" : "登録";
         }
 
         private async void Bookmark_Click(object sender, RoutedEventArgs e)

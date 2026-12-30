@@ -9,7 +9,6 @@
         <Grid.RowDefinitions>
             <RowDefinition Height="Auto" />
             <RowDefinition Height="*" />
-            <RowDefinition Height="Auto" />
         </Grid.RowDefinitions>
 
         <!-- Compact Line Selector Header -->
@@ -56,25 +55,16 @@
                 <Button Content="−" Width="40" Height="40" Background="#CC181818" Foreground="White" FontSize="20" BorderThickness="0" Click="ZoomOut_Click" />
             </StackPanel>
         </Grid>
-
-        <!-- Bottom AppBar -->
-        <Grid Grid.Row="2" Background="#181818" Height="56">
-            <Grid.ColumnDefinitions>
-                <ColumnDefinition Width="*" />
-                <ColumnDefinition Width="*" />
-            </Grid.ColumnDefinitions>
-            <Button Grid.Column="0" Background="Transparent" BorderThickness="0" HorizontalAlignment="Stretch" Click="ShowTokyoHub_Click">
-                <StackPanel HorizontalAlignment="Center">
-                    <TextBlock Text="&#xE7C0;" FontFamily="Segoe MDL2 Assets" Foreground="White" FontSize="17" HorizontalAlignment="Center" />
-                    <TextBlock Text="首都圏主要" Foreground="#CCCCCC" FontSize="10" HorizontalAlignment="Center" />
-                </StackPanel>
-            </Button>
-            <Button Grid.Column="1" Background="Transparent" BorderThickness="0" HorizontalAlignment="Stretch" Click="Back_Click">
-                <StackPanel HorizontalAlignment="Center">
-                    <TextBlock Text="&#xE72B;" FontFamily="Segoe MDL2 Assets" Foreground="White" FontSize="17" HorizontalAlignment="Center" />
-                    <TextBlock Text="戻る" Foreground="#CCCCCC" FontSize="10" HorizontalAlignment="Center" />
-                </StackPanel>
-            </Button>
-        </Grid>
     </Grid>
+
+    <Page.BottomAppBar>
+        <CommandBar Background="#181818" Foreground="White" ClosedDisplayMode="Compact">
+            <AppBarButton Label="首都圏主要" Click="ShowTokyoHub_Click">
+                <AppBarButton.Icon>
+                    <FontIcon Glyph="&#xE7C0;" />
+                </AppBarButton.Icon>
+            </AppBarButton>
+            <AppBarButton Label="戻る" Icon="Back" Click="Back_Click" />
+        </CommandBar>
+    </Page.BottomAppBar>
 </Page>

@@ -284,41 +284,26 @@ namespace NorikaeMetro
 
         private void OpenMap_Click(object sender, RoutedEventArgs e)
         {
-            DrawerOverlay.Visibility = Visibility.Collapsed;
             Frame.Navigate(typeof(RouteMapPage));
         }
 
         private void OpenTimetable_Click(object sender, RoutedEventArgs e)
         {
-            DrawerOverlay.Visibility = Visibility.Collapsed;
             Frame.Navigate(typeof(TimetablePage));
         }
 
         private void OpenStatus_Click(object sender, RoutedEventArgs e)
         {
-            DrawerOverlay.Visibility = Visibility.Collapsed;
             Frame.Navigate(typeof(ServiceStatusPage));
-        }
-
-        private void OpenDrawer_Click(object sender, RoutedEventArgs e)
-        {
-            DrawerOverlay.Visibility = Visibility.Visible;
-        }
-
-        private void CloseDrawer_Tapped(object sender, TappedRoutedEventArgs e)
-        {
-            DrawerOverlay.Visibility = Visibility.Collapsed;
         }
 
         private void DrawerSearch_Click(object sender, RoutedEventArgs e)
         {
-            DrawerOverlay.Visibility = Visibility.Collapsed;
             MainPivot.SelectedIndex = 0;
         }
 
         private void DrawerBookmarks_Click(object sender, RoutedEventArgs e)
         {
-            DrawerOverlay.Visibility = Visibility.Collapsed;
             MainPivot.SelectedIndex = 1;
         }
     }

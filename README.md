@@ -1,6 +1,6 @@
 # 乗換 Metro (Norikae Metro)
 
-2013 年に提供開始された Windows Phone 向け『乗換NAVITIME』の画面構成・操作感をイメージして作成した、Windows 10 Mobile 向け非公式・個人開発の乗換案内 UWP アプリ（`1.0.0.0`）です。
+2013 年に提供開始された Windows Phone 向け『乗換NAVITIME』の画面構成・操作感をイメージして作成した、Windows 10 Mobile 向け非公式・個人開発の乗換案内 UWP アプリ（`1.0.1.0`）です。
 
 ![icon](Assets/Square150x150Logo.png)
 
@@ -18,7 +18,7 @@
 - **時刻表**: 駅検索 → 路線・方面選択 → `平日 / 土曜 / 休日` 切替・ライムグリーンの時台バッジ・種別色分け・`始発` バッジ・番線表示
 - **運行情報**: 全国 8 エリアの鉄道運行状況（遅延・運転見合わせ／平常運転）と更新時刻
 - **履歴 / ブックマーク**: ローカル保存（`saved_searches.json`）、`★ / ☆` 切替、ワンタップ再検索、削除
-- **クラシック Metro UI**: ピッチブラック（`#000000`）背景・ライムグリーン（`#8CC63F`）アクセント・下部 ApplicationBar ＋ `…` ドロワーメニュー
+- **クラシック Metro UI**: ピッチブラック（`#000000`）背景・ライムグリーン（`#8CC63F`）アクセント・UWP 標準 `CommandBar`（`BottomAppBar`＋`SecondaryCommands`）
 
 ## 使用データソース（API キー不要）
 - [HeartRails Express API](https://express.heartrails.com/api.html): 駅名サジェスト・都道府県／路線／駅座標

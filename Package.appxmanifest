@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Package xmlns="http://schemas.microsoft.com/appx/manifest/foundation/windows10" xmlns:mp="http://schemas.microsoft.com/appx/2014/phone/manifest" xmlns:uap="http://schemas.microsoft.com/appx/manifest/uap/windows10" IgnorableNamespaces="uap mp">
-  <Identity Name="NorikaeMetro.WP" Publisher="CN=C0415FFB-91CC-437B-A96F-855211BF77AD" Version="1.0.0.0" />
+  <Identity Name="NorikaeMetro.WP" Publisher="CN=C0415FFB-91CC-437B-A96F-855211BF77AD" Version="1.0.1.0" />
   <mp:PhoneIdentity PhoneProductId="b91d4f62-8c7e-4b3a-a52f-1e0d9b8c7a34" PhonePublisherId="00000000-0000-0000-0000-000000000000" />
   <Properties>
     <DisplayName>乗換 Metro</DisplayName>
